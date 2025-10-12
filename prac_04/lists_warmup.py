@@ -1,3 +1,8 @@
+"""
+CP1404/CP5632 Practical - Suggested Solution
+Lists "warm-up"
+"""
+
 numbers = [3, 1, 4, 1, 5, 9, 2]
 
 # numbers[0] --> 3
